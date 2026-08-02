@@ -1,6 +1,6 @@
 baseURL = "https://zoeeqiu.github.io/"
-languageCode = "zh-cn"
-title = "霓虹背后"
+locale = "zh-cn"
+title = "霓虹背面"
 theme = "PaperMod"
 
 [pagination]
@@ -18,26 +18,37 @@ theme = "PaperMod"
   TocOpen = false
 
 [params.homeInfoParams]
-  Title = "Hi，我是 Holly"
+  Title = "霓虹背面"
   Content = "这里记录我的职业探索、生活观察、音乐练习和各种感悟"
 
-[[menu.main]]
-  identifier = "archives"
-  name = "归档"
-  url = "/archives/"
-  weight = 10
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
 
-[[menu.main]]
-  identifier = "tags"
-  name = "标签"
-  url = "/tags/"
-  weight = 20
+[menu]
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 10
 
-[[menu.main]]
-  identifier = "search"
-  name = "搜索"
-  url = "/search/"
-  weight = 30
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 20
 
-[outputs]
-  home = ["HTML", "RSS", "JSON"]
+  [[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 40
+
