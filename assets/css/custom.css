@@ -1,0 +1,40 @@
+/* 让父级菜单支持相对定位 */
+.menu #menu li {
+    position: relative;
+}
+
+/* 隐藏子菜单项，鼠标悬停时显示 */
+.menu #menu li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 6px 0;
+    z-index: 99;
+    min-width: 120px;
+}
+
+/* 鼠标移到“分类”上时，展开下拉菜单 */
+.menu #menu li:hover > ul {
+    display: block;
+}
+
+/* 下拉菜单子项样式 */
+.menu #menu li ul li {
+    display: block;
+    margin: 0;
+}
+
+.menu #menu li ul li a {
+    padding: 8px 16px;
+    display: block;
+    white-space: nowrap;
+}
+
+.menu #menu li ul li a:hover {
+    background: var(--tertiary);
+}
