@@ -37,15 +37,44 @@ theme = "PaperMod"
     url = "/tags/"
     weight = 20
 
+  # 一级菜单：分类（作为父级）
   [[menu.main]]
     identifier = "categories"
     name = "分类"
     url = "/categories/"
     weight = 30
 
+  # 以下是“分类”下的四个二级子菜单：
+  [[menu.main]]
+    identifier = "kaleidoscope"
+    name = "万花筒"
+    url = "/categories/万花筒/"
+    parent = "categories" # 指定父级为 categories
+    weight = 1
+
+  [[menu.main]]
+    identifier = "input_list"
+    name = "输入清单"
+    url = "/categories/输入清单/"
+    parent = "categories"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "toolbox"
+    name = "工具箱"
+    url = "/categories/工具箱/"
+    parent = "categories"
+    weight = 3
+
+  [[menu.main]]
+    identifier = "evolution"
+    name = "进化论"
+    url = "/categories/进化论/"
+    parent = "categories"
+    weight = 4
+
   [[menu.main]]
     identifier = "search"
     name = "搜索"
     url = "/search/"
     weight = 40
-
