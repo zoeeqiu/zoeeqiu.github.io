@@ -1,9 +1,9 @@
-/* 让父级菜单支持相对定位 */
+/* 让导航栏菜单支持相对定位 */
 .menu #menu li {
     position: relative;
 }
 
-/* 隐藏子菜单项，鼠标悬停时显示 */
+/* 默认隐藏二级下拉菜单 */
 .menu #menu li ul {
     display: none;
     position: absolute;
@@ -12,13 +12,14 @@
     background: var(--entry);
     border: 1px solid var(--border);
     border-radius: 6px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     padding: 6px 0;
     z-index: 99;
     min-width: 120px;
+    list-style: none;
 }
 
-/* 鼠标移到“分类”上时，展开下拉菜单 */
+/* 鼠标悬停在“分类”时显示下拉框 */
 .menu #menu li:hover > ul {
     display: block;
 }
