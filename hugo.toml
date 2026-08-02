@@ -21,11 +21,8 @@ theme = "PaperMod"
   Title = "霓虹背面"
   Content = "这里记录我的职业探索、生活观察、音乐练习和各种感悟"
 
-outputs:
-  home:
-    - HTML
-    - RSS
-    - JSON
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [menu]
   [[menu.main]]
