@@ -1,0 +1,11 @@
+{{- define "main" }}
+<div class="not-found" style="text-align:center;padding:4rem 1rem;">
+  <div style="font-size:4rem;font-weight:700;line-height:1;">404</div>
+  <p>这一页好像走丢了，或者还没有被写出来。</p>
+  <p>
+    <a href="{{ "/" | relLangURL }}">回到首页</a> ·
+    <a href="{{ "/archives/" | relLangURL }}">查看归档</a> ·
+    <a href="{{ "/search/" | relLangURL }}">搜索文章</a>
+  </p>
+</div>
+{{- end }}
