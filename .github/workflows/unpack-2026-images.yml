@@ -1,0 +1,23 @@
+name: Unpack 2026 article images
+on:
+  push:
+    paths:
+      - blog-2026-images.zip
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack images
+        run: |
+          unzip -o blog-2026-images.zip
+          rm blog-2026-images.zip
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/images/2026 blog-2026-images.zip
+          git commit -m "content: add 2026 article images"
+          git push
