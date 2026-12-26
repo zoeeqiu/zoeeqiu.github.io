@@ -4,7 +4,6 @@ date = 2026-05-25T00:33:28+08:00
 draft = false
 categories = ["工具箱"]
 tags = ["信用分析", "AI基础设施", "债务融资"]
-summary = "AI 热潮背后，算力资产正在被重新定价。"
 +++
 
 ![配图 1](/images/2026/compute-financing/01.webp)

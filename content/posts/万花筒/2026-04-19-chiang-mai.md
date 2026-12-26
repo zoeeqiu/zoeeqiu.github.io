@@ -4,7 +4,6 @@ date = 2026-04-19T11:37:29+08:00
 draft = false
 categories = ["万花筒"]
 tags = ["旅行", "清迈", "爵士乐"]
-summary = "去清迈吃船面、听爵士，顺便储备体能。"
 +++
 
 [曼谷之旅](https://mp.weixin.qq.com/s?__biz=MzU4MjQ1MzQ2OA==&mid=2247484894&idx=1&sn=3e92fc9a7069c2ea5f6c8b3e7769391a&scene=21#wechat_redirect)后，发现泰国真是一个适合临时起意去旅行的地方，于是本特种兵再接再厉打算去一下著名体校清迈，试图为日后更高强度的特种兵行程储备体能。
