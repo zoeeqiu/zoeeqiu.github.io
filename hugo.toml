@@ -69,13 +69,6 @@ theme = "Stack"
     [menu.main.params]
       icon = "user"
   [[menu.main]]
-    identifier = "now"
-    name = "现在"
-    url = "/now/"
-    weight = 3
-    [menu.main.params]
-      icon = "clock"
-  [[menu.main]]
     identifier = "archives"
     name = "归档"
     url = "/archives/"
@@ -103,12 +96,6 @@ theme = "Stack"
     weight = 7
     [menu.main.params]
       icon = "search"
-  [[menu.social]]
-    identifier = "github"
-    name = "GitHub"
-    url = "https://github.com/zoeeqiu"
-    [menu.social.params]
-      icon = "brand-github"
   [[menu.social]]
     identifier = "rss"
     name = "RSS"
